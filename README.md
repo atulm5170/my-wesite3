@@ -4,5 +4,5 @@ This is my first project using Git and GitHub.
 
 Technologies:
 - HTML
-- CSS
+- CSS.
 - JavaScript.
